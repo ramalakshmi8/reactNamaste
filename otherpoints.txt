@@ -1,0 +1,2 @@
+the react Elements are basically Elements
+two links are tehre on for the react things and the other are about the dom manipulation

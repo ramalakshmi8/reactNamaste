@@ -1,0 +1,20 @@
+<!-- actual dom manipulation in html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>actual Dom manipulation in js</title>
+  </head>
+  <body>
+    <p>Namaste Javascript</p>
+    <script>
+      const pTag = document.querySelector("p");
+      pTag.innerText =
+        "Namaste Javascript - updated using actual DOM manipulation";
+      const heading = document.createElement("h1");
+      heading.innerText = "This is a heading created using DOM manipulation";
+      document.body.append(heading);
+    </script>
+  </body>
+</html>
